@@ -1,0 +1,46 @@
+body{
+background-color: orange;
+}
+h1{
+text-decoration: underline;
+font-size : 50px;
+font-style: italic;
+font-family: "Algerian";
+text-align: center;
+}
+h4{
+color: blue;
+font-size: 22px;
+}
+h2{
+color: navy blue;
+font-size: 24px;
+}
+p{
+font-size: 22px;
+}
+ul{
+font-size: 22px;
+}
+#p1{
+font-style: italic;
+}
+html{
+border: 1px solid black;
+text-align: justify;
+text-align: left;
+font-family: "Times new roman";
+margin-left: 50px;
+margin-right: 50px;
+}
+.div-para{
+background-image: url("36734322.jpg");
+color: green;
+filter: brightness(0.7);
+background-size: cover;
+}
+.div-img{
+width: 150px;
+heigth:100px;
+object-position: center;
+}
